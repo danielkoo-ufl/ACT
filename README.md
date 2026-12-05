@@ -22,8 +22,8 @@ The system combines object detection, pose estimation, action recognition, machi
 - [Docker Deployment](#docker-deployment)
 - [Troubleshooting](#troubleshooting)
 - [Limitations and Future Improvements](#limitations-and-future-improvements)
-- [Demo Behind the Scenes] (#Demo 1)
-- [Demo ACT in Action] (#Demo 2).
+- [Demo Behind the Scenes](#Demo-1).
+- [Demo ACT in Action](#Demo-2).
 ---
 
 ## Project Overview
