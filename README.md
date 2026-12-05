@@ -22,7 +22,8 @@ The system combines object detection, pose estimation, action recognition, machi
 - [Docker Deployment](#docker-deployment)
 - [Troubleshooting](#troubleshooting)
 - [Limitations and Future Improvements](#limitations-and-future-improvements)
-
+- [Demo Behind the Scenes] (#Demo 1)
+- [Demo ACT in Action] (#Demo 2).
 ---
 
 ## Project Overview
@@ -662,6 +663,8 @@ The current implementation includes object detection, pose estimation, action re
 
 The project is intended as a foundation for further experimentation with assistants that can interpret physical context and provide useful assistance without requiring every interaction to begin with a manually written prompt.
 
-## License
-
-Add the project's license here before redistributing or permitting reuse of the source code.
+## Demos
+### Demo 1
+https://youtu.be/fOhKxh3eJzQ
+### Demo 2
+https://youtu.be/gKu_s7epUDE
